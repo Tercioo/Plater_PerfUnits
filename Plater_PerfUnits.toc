@@ -8,21 +8,7 @@
 ## IconTexture-blank: 982414
 ## IconTexture: Interface\AddOns\Plater\images\cast_bar
 ## SavedVariables: PlaterPerfUnitsDB
-#@version-retail@
-## Version: @project-version@-Retail
-#@end-version-retail@
-#@version-bcc@
-## Version: @project-version@-BCC
-#@end-version-bcc@
-#@version-wrath@
-## Version: @project-version@-Wrath
-#@end-version-wrath@
-#@version-cata@
-## Version: @project-version@-Cata
-#@end-version-cata@
-#@version-classic@
-## Version: @project-version@-Vanilla
-#@end-version-classic@
+## Version: @project-version@
 ## X-Curse-Project-ID: 1030801
 ## X-Wago-ID: ZKxq0pGk
 
